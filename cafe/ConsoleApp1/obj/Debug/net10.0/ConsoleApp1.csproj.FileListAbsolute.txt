@@ -1,0 +1,15 @@
+D:\programming\cafe\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.exe
+D:\programming\cafe\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.deps.json
+D:\programming\cafe\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.runtimeconfig.json
+D:\programming\cafe\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.dll
+D:\programming\cafe\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.pdb
+D:\programming\cafe\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+D:\programming\cafe\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfoInputs.cache
+D:\programming\cafe\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfo.cs
+D:\programming\cafe\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+D:\programming\cafe\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.sourcelink.json
+D:\programming\cafe\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.dll
+D:\programming\cafe\ConsoleApp1\obj\Debug\net10.0\refint\ConsoleApp1.dll
+D:\programming\cafe\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.pdb
+D:\programming\cafe\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.genruntimeconfig.cache
+D:\programming\cafe\ConsoleApp1\obj\Debug\net10.0\ref\ConsoleApp1.dll
